@@ -21,3 +21,6 @@ Download the latest linux-amd64 zip file and extract it. Run the CatClicker Unix
 
 # Building from Source with Processing
 Clone the repo at `https://github.com/flintvivi/CatClicker.git` or download the source code [here.](https://github.com/flintvivi/CatClicker/archive/refs/heads/main.zip) Unzip, then open the CatClicker.pde document in Processing and either run it from there or export the application.
+
+# AI Disclosure
+This project is certified 100% Human Generated in line with my professor's academic integrity policy!
