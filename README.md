@@ -1,5 +1,5 @@
 # CatClicker
-A fun Java clicker game with my cats!
+A fun Processing clicker game with my cats!
 
 # About
 This was created for my final project in COS 140 at UMF. It's a game inspired by Cookie Clicker where you click my cats for Meows and use those Meows for items to get more Meows. Pretty simple gameplay loop!
