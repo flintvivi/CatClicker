@@ -3,7 +3,6 @@ SoundFile [] meows = new SoundFile[3];
 
 Cat cat;
 PImage [] cats = new PImage[10];
-PImage bgImage;
 String [] catFiles, soundFiles; 
 boolean keyIsReleased = true;
 
@@ -78,10 +77,6 @@ void setup() {
   else {
     println("Meows loaded!");
   }
-  
-  
-  bgImage = loadImage("MyHouse.jpg");
-  bgImage.resize(width, height);
 }
 
 void draw() {
